@@ -17,7 +17,7 @@ import Stripe from "stripe";
 // Stripe初期化
 // ========================================
 
-const STRIPE_API_VERSION = "2026-10-28.endive" as const;
+const STRIPE_API_VERSION = "2026-11-18.endive" as const;
 
 function getStripe() {
   return new Stripe(env.STRIPE_SECRET_KEY, { apiVersion: STRIPE_API_VERSION });
