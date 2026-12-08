@@ -95,8 +95,8 @@ importers:
         version: 3.7.3
     devDependencies:
       '@convex-dev/eslint-plugin':
-        specifier: ^5.0.1
-        version: 5.0.1(convex@1.51.1(@clerk/react@6.20.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1))(eslint@9.39.2(jiti@2.7.0))
+        specifier: ^6.0.0
+        version: 6.0.0(convex@1.51.1(@clerk/react@6.20.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1))(eslint@9.39.2(jiti@2.7.0))
       '@edge-runtime/vm':
         specifier: ^5.0.0
         version: 5.0.0
@@ -286,8 +286,8 @@ packages:
       react-dom:
         optional: true
 
-  '@convex-dev/eslint-plugin@5.0.1':
-    resolution: {integrity: sha512-/zW1ihbthQ+ZRJhzjKVLosmQaLmsbayXu05o7JAKrWMZveBmMX/IuJo1XGZBlhEWL3cBBc1s6uI2XXDar/Pw1A==}
+  '@convex-dev/eslint-plugin@6.0.0':
+    resolution: {integrity: sha512-dVF2+gkdDQAyuN0u4YtsO95qrmH0U0TN2cEiJQ8qaMsPsvlhCW7JhJBi7s28p4iHNFbecP0E0PjegilLoGzcAQ==}
     peerDependencies:
       convex: ^1.43.0
 
@@ -5194,10 +5194,10 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@convex-dev/eslint-plugin@5.0.1(convex@1.51.1(@clerk/react@6.20.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1))(eslint@9.39.2(jiti@2.7.0))':
+  '@convex-dev/eslint-plugin@6.0.0(convex@1.51.1(@clerk/react@6.20.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1))(eslint@9.39.2(jiti@2.7.0))':
     dependencies:
       '@typescript-eslint/parser': 8.58.2(eslint@9.39.2(jiti@2.7.0))(typescript@5.9.3)
-      '@typescript-eslint/types': 8.58.1
+      '@typescript-eslint/types': 8.58.2
       '@typescript-eslint/utils': 8.58.1(eslint@9.39.2(jiti@2.7.0))(typescript@5.9.3)
       convex: 1.51.1(@clerk/react@6.20.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       typescript: 5.9.3
@@ -7219,8 +7219,8 @@ snapshots:
 
   '@typescript-eslint/project-service@8.58.1(typescript@5.9.3)':
     dependencies:
-      '@typescript-eslint/tsconfig-utils': 8.58.1(typescript@5.9.3)
-      '@typescript-eslint/types': 8.58.1
+      '@typescript-eslint/tsconfig-utils': 8.69.0(typescript@5.9.3)
+      '@typescript-eslint/types': 8.69.0
       debug: 4.4.3
       typescript: 5.9.3
     transitivePeerDependencies:
@@ -7301,7 +7301,7 @@ snapshots:
       '@typescript-eslint/visitor-keys': 8.58.1
       debug: 4.4.3
       minimatch: 10.2.6
-      semver: 7.8.5
+      semver: 7.8.6
       tinyglobby: 0.2.17
       ts-api-utils: 2.5.0(typescript@5.9.3)
       typescript: 5.9.3
@@ -7316,7 +7316,7 @@ snapshots:
       '@typescript-eslint/visitor-keys': 8.58.2
       debug: 4.4.3
       minimatch: 10.2.6
-      semver: 7.8.5
+      semver: 7.8.6
       tinyglobby: 0.2.17
       ts-api-utils: 2.5.0(typescript@5.9.3)
       typescript: 5.9.3
