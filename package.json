@@ -33,7 +33,7 @@
     "@radix-ui/react-slot": "^1.5.3",
     "@sentry/nextjs": "^10.75.3",
     "@serwist/turbopack": "^9.6.0",
-    "@tanstack/react-table": "^8.21.3",
+    "@tanstack/react-table": "^9.3.8",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "convex": "^1.51.2",
